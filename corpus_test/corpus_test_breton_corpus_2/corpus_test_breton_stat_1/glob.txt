@@ -1,0 +1,6 @@
+Résumé
+Nombre de textes : 47
+Nombre d'occurrences : 11111
+Nombre de formes : 1232
+Nombre d'hapax : 566 (5.09% des occurrences - 45.94% des formes)
+Moyenne d'occurrences par texte : 236.40
